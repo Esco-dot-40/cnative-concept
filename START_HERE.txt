@@ -1,0 +1,37 @@
+==================================================
+  HOW TO START THE CLASSICNATIVE PROJECT
+==================================================
+
+You need to:
+1. Activate the virtual environment
+2. Change to the api directory
+3. Run uvicorn
+
+CORRECT COMMANDS:
+-----------------
+
+cd c:\Users\voee1\Desktop\classicnative\api
+venv\Scripts\activate
+uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+
+OR JUST DOUBLE-CLICK:
+---------------------
+
+START_BACKEND.bat (runs the commands above automatically)
+
+==================================================
+
+WHAT WENT WRONG:
+- You were in the wrong directory (root instead of api/)
+- Virtual environment wasn't activated
+- uvicorn is installed IN the venv, not globally
+
+FRONTEND:
+---------
+
+In a SEPARATE terminal:
+
+cd c:\Users\voee1\Desktop\classicnative\web
+npm run dev
+
+==================================================

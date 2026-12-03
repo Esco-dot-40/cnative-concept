@@ -1,0 +1,36 @@
+.layout {
+  min-height: 100vh;
+  position: relative;
+}
+
+/* transparent = hero page — nav is fixed/floating so no top padding offset needed */
+.main {
+  padding-top: 68px; /* matches nav height */
+}
+
+.mainTransparent {
+  padding-top: 0;
+}
+
+.wide {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-6);
+}
+
+.narrow {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-6);
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding-top: 60px;
+  }
+
+  .wide,
+  .narrow {
+    padding: 0 var(--spacing-4);
+  }
+}

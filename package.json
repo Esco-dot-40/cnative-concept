@@ -1,0 +1,19 @@
+{
+  "name": "classicnative",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ClassicNative personal website",
+  "scripts": {
+    "dev": "npm run install:all && npm run dev:start",
+    "install:all": "cd web && npm install && cd ../api && pip install -r requirements.txt",
+    "dev:start": "cd web && npm run dev",
+    "build": "cd web && npm run build",
+    "test": "npm run test:api && npm run test:web",
+    "test:api": "cd api && pytest",
+    "test:web": "cd web && npm run test",
+    "test:e2e": "cd web && npm run test:e2e"
+  },
+  "keywords": ["streaming", "portfolio", "kick"],
+  "author": "ClassicNative",
+  "license": "UNLICENSED"
+}

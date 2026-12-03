@@ -1,0 +1,9 @@
+Missing dependency found! 
+
+Run this command in your terminal:
+
+cd c:\Users\voee1\Desktop\classicnative\api
+pip install pydantic-settings
+
+Then try starting the server again:
+uvicorn app.main:app --reload

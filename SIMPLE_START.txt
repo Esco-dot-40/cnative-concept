@@ -1,0 +1,49 @@
+================================================
+  CLASSICNATIVE - SIMPLE START GUIDE
+================================================
+
+STEP 1: Install Missing Packages
+---------------------------------
+Double-click: INSTALL_MISSING.bat
+
+This will install uvicorn (the web server)
+
+STEP 2: Start Backend
+---------------------
+Double-click: START_BACKEND.bat
+
+You should see:
+  "Uvicorn running on http://0.0.0.0:8000"
+
+Test: Open http://localhost:8000/api/health
+
+STEP 3: Install Frontend (if not done)
+--------------------------------------
+Open PowerShell/CMD:
+
+  cd c:\Users\voee1\Desktop\classicnative\web
+  npm install
+
+STEP 4: Start Frontend
+----------------------
+Double-click: START_FRONTEND.bat
+
+You should see:
+  "Local: http://localhost:5173/"
+
+Test: Open http://localhost:5173
+
+================================================
+
+TROUBLESHOOTING:
+
+If START_BACKEND.bat still doesn't work:
+
+1. Open PowerShell/CMD
+2. Run these commands:
+
+   cd c:\Users\voee1\Desktop\classicnative\api
+   py -m pip install -r requirements.txt
+   py -m uvicorn app.main:app --reload
+
+================================================

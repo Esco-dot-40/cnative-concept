@@ -1,0 +1,32 @@
+# Web Framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+pydantic-settings==2.7.1
+
+# Database
+sqlalchemy==2.0.36
+alembic==1.14.0
+aiosqlite==0.20.0
+
+# Security
+passlib[argon2]==1.7.4
+python-jose[cryptography]==3.3.0
+pyotp==2.9.0
+itsdangerous==2.2.0
+
+# HTTP Client
+httpx==0.28.1
+
+# Utilities
+python-dotenv==1.0.1
+# Note: Pillow removed for Python 3.15 compatibility
+# Will be added in Task 5 when Python 3.15 support is available
+# For now: pillow==10.4.0
+python-magic-bin==0.4.14; sys_platform == 'win32'
+python-magic==0.4.27; sys_platform != 'win32'
+
+# Development
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0

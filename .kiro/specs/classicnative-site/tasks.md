@@ -1,0 +1,32 @@
+# Implementation Plan
+
+- [x] 1. Scaffold web, api, tests, `.env.example` and a one-command dev start
+  - _Requirements: 3.1_
+- [x] 2. Design tokens, fonts, layout, navigation, empty states
+  - _Requirements: 3.3, 3.4, 12.2_
+- [ ] 3. Database models, migrations, public read API
+  - _Requirements: 3.2, 4.1_
+- [ ] 4. Admin auth: CLI account creation, TOTP, sessions, CSRF, rate limit
+  - _Requirements: 8.1, 8.2, 8.3, 8.4, 8.5_
+- [ ] 5. Media library with validation and re-encoding
+  - _Requirements: 10.1, 10.2, 10.3, 10.4_
+- [ ] 6. Wins: admin CRUD and ordering, public showcase and detail view
+  - _Requirements: 4.1, 4.2, 4.3, 4.4, 9.1_
+- [ ] 7. Twitch service: token, URL parsing, metadata, daily availability check
+  - _Requirements: 5.5, 5.6, 9.2, 9.4_
+- [ ] 8. Watch pages: admin CRUD, thumbnail cards, click-to-load player, phone fallback
+  - _Requirements: 5.1, 5.2, 5.3, 5.4, 9.1, 9.3_
+- [ ] 9. Live status
+  - _Requirements: 6.1, 6.2, 6.3_
+- [ ] 10. Home, About, Socials, Community, posts and settings editors
+  - _Requirements: 3.1, 3.2, 7.1, 9.5_
+- [ ] 11. Analytics events, click tracking, Analytics and Overview pages
+  - _Requirements: 7.2, 9.6, 11.1, 11.2, 11.3_
+- [ ] 12. Loader and embers, with reduced-motion fallbacks
+  - _Requirements: 1.1, 1.2, 1.3, 1.4, 2.1, 2.2, 2.3, 2.4_
+- [ ] 13. Meta tags, performance and accessibility pass
+  - _Requirements: 12.1, 12.2, 12.3_
+- [ ] 14. Deployment files, backups, restore test, owner's guide
+  - _Requirements: 12.4_
+- [ ] 15. Verify every acceptance criterion and report any not met
+  - _Requirements: all_
